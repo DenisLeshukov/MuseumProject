@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="/style.css">
+        <title>Музеи города — каталог</title>
+        <script type="module" src="/catalog.js"></script>
+    </head>
+    <body>
+        <header>
+            <div class="bar">
+                <a class="brand" href="/">
+                    <span class="mark" aria-hidden="true">М</span>
+                    Музеи города
+                </a>
+                <a class="nav" href="/#catalog">Каталог музеев</a>
+            </div>
+        </header>
+
+        <main class="wrap">
+            <section class="hero">
+                <div>
+                    <p class="location">
+                        <span aria-hidden="true">◇</span>
+                        <span id="city"></span>
+                    </p>
+                    <h1>Музеи<br><i>города</i></h1>
+                </div>
+                <canvas class="facade" aria-hidden="true"></canvas>
+            </section>
+
+            <section id="catalog">
+                <h2>Каталог музеев</h2>
+
+                <form id="filters">
+                    <label>
+                        Поиск по названию или адресу
+                        <input type="search" id="search" placeholder="Введите название музея или улицу">
+                    </label>
+                    <label>
+                        Категория экспонатов
+                        <select id="category">
+                            <option value="">Все категории</option>
+                        </select>
+                    </label>
+                    <button type="reset">Сбросить</button>
+                </form>
+
+                <div id="setupError"></div>
+                <p id="count" role="status"></p>
+                <div id="results" class="grid"></div>
+            </section>
+        </main>
+
+        <footer>
+            <span>Музеи города</span>
+            <a href="#catalog">К каталогу</a>
+        </footer>
+    </body>
+</html>
